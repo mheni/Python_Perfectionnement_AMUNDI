@@ -1,0 +1,11 @@
+fonds_code,mesure,seuil_alerte,seuil_critique
+FR-ACT-001,Volatilite,0.15,0.20
+FR-ACT-001,VaR historique 95%,0.015,0.025
+FR-ACT-001,Max drawdown,0.15,0.19
+FR-OBL-001,Volatilite,0.015,0.03
+FR-OBL-001,Max drawdown,0.03,0.06
+FR-DIV-001,Volatilite,0.10,0.15
+FR-DIV-001,VaR parametrique 99%,0.015,0.025
+FR-DIV-001,Max drawdown,0.10,0.15
+FR-MON-001,VaR historique 95%,0.003,0.005
+FR-MON-001,Max drawdown,0.01,0.02

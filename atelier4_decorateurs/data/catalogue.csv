@@ -1,0 +1,15 @@
+type,isin,nom,devise,prix,emetteur,secteur,coupon,maturite,indice,frais,sous_jacent,multiplicateur,echeance,strike,option_type,taux
+Action,FR0000000011,Alpha Industries,EUR,120.50,Alpha Industries,Industrie,,,,,,,,,,
+Action,FR0000000029,Beta Energie,EUR,45.20,Beta Energie,Energie,,,,,,,,,,
+Action,DE0000000036,Gamma Banque,EUR,88.10,Gamma Banque,Finance,,,,,,,,,,
+Action,ES0000000044,Delta Telecom,EUR,12.75,Delta Telecom,Telecoms,,,,,,,,,,
+Action,CH0000000051,Epsilon Pharma,CHF,215.30,Epsilon Pharma,Sante,,,,,,,,,,
+Obligation,FR0000000069,Etat 2031,EUR,98.50,Etat Francais,,2.50,2031-05-25,,,,,,,,
+Obligation,FR0000000077,Alpha Industries 2029,EUR,101.20,Alpha Industries,,3.75,2029-09-15,,,,,,,,
+Obligation,DE0000000085,Gamma Banque 2033,EUR,95.40,Gamma Banque,,4.10,2033-03-01,,,,,,,,
+ETF,LU0000000093,ETF Monde,EUR,310.00,Fournisseur ETF Europe,,,,MSCI World,0.20,,,,,,
+ETF,LU0000000101,ETF Europe Obligataire,EUR,52.40,Fournisseur ETF Europe,,,,Indice Oblig Euro,0.15,,,,,,
+Monetaire,FR0000000119,Fonds Monetaire Euro,EUR,1052.30,Gamma Banque,,,,,,,,,,,3.10
+Future,DE0000000127,Future Indice Europe,EUR,4800.00,Bourse Derivee Europe,,,,,,Indice Europe,10,2027-03-19,,,
+Option,DE0000000135,Call Indice Europe 4900,EUR,185.00,Bourse Derivee Europe,,,,,,Indice Europe,10,2027-06-18,4900,CALL,
+Option,DE0000000143,Put Indice Europe 4600,EUR,92.50,Bourse Derivee Europe,,,,,,Indice Europe,10,2027-06-18,4600,PUT,

@@ -1,0 +1,5 @@
+code,type,nom,devise,nb_parts,liquidites
+FR-ACT-001,FondsActions,Fonds Actions Europe,EUR,10000,50000
+FR-OBL-001,FondsObligataire,Fonds Obligataire Euro,EUR,7000,30000
+FR-DIV-001,FondsDiversifie,Fonds Diversifie Equilibre,EUR,9000,40000
+FR-MON-001,FondsMonetaire,Fonds Monetaire Court Terme,EUR,1100,20000
