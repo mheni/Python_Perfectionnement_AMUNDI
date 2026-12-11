@@ -1,0 +1,39 @@
+"""Exercice 4 - verrou (correction)."""
+import threading
+import time
+
+
+class Compteur:
+    def __init__(self):
+        self.valeur = 0
+        self._verrou = threading.Lock()
+
+    def incrementer_sans_verrou(self):
+        courant = self.valeur
+        time.sleep(0)
+        self.valeur = courant + 1
+
+    def incrementer_avec_verrou(self):
+        with self._verrou:
+            courant = self.valeur
+            time.sleep(0)
+            self.valeur = courant + 1
+
+
+def lancer(methode, nb_threads=4, par_thread=200):
+    def travail():
+        for _ in range(par_thread):
+            methode()
+    threads = [threading.Thread(target=travail) for _ in range(nb_threads)]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+
+
+sans, avec = Compteur(), Compteur()
+lancer(sans.incrementer_sans_verrou)
+lancer(avec.incrementer_avec_verrou)
+print("Attendu : 800")
+print("Sans verrou exact :", sans.valeur == 800)
+print("Avec verrou :", avec.valeur)

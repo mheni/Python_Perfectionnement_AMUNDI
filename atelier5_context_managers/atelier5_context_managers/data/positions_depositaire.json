@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-10",
+  "source": "depositaire (fictif)",
+  "positions": [
+    {
+      "fonds_code": "FR-DIV-001",
+      "isin": "LU0000000093",
+      "quantite": 1000
+    },
+    {
+      "fonds_code": "FR-DIV-001",
+      "isin": "FR0000000011",
+      "quantite": 1000
+    },
+    {
+      "fonds_code": "FR-DIV-001",
+      "isin": "FR0000000029",
+      "quantite": 3000
+    },
+    {
+      "fonds_code": "FR-DIV-001",
+      "isin": "FR0000000069",
+      "quantite": 2000
+    },
+    {
+      "fonds_code": "FR-DIV-001",
+      "isin": "DE0000000085",
+      "quantite": 1000
+    },
+    {
+      "fonds_code": "FR-DIV-001",
+      "isin": "FR0000000119",
+      "quantite": 100
+    },
+    {
+      "fonds_code": "FR-DIV-001",
+      "isin": "DE0000000127",
+      "quantite": 1
+    },
+    {
+      "fonds_code": "FR-MON-001",
+      "isin": "FR0000000119",
+      "quantite": 1000
+    },
+    {
+      "fonds_code": "FR-MON-001",
+      "isin": "ES0000000044",
+      "quantite": 10000
+    }
+  ]
+}
